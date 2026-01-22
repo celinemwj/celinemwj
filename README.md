@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on ai flying 3d drone with hand gesture<br>👯 I’m looking to collaborate on more open source project<br>🌱 I’m currently learning<br>Advanced computer vision, distributed AI systems, backend development (FastAPI, MongoDB), and how to design robust, maintainable architectures under real constraints.<br><br>💬 Ask me about<br>Object detection & dataset creation, autonomous robots, web scraping pipelines, hackathon project design, or overthinking system architecture before implementation.<br><br>⚡ Fun fact<br>I’m equally obsessed with code and meaning — I like understanding why a system exists as much as how it works.
+🔭 I’m currently working on ai flying 3d drone with hand gesture<br>👯 I’m looking to collaborate on more open source project<br>🌱 I’m currently learning<br>Advanced computer vision, distributed AI systems, backend development (FastAPI, MongoDB), and how to design robust, maintainable architectures under real constraints.<br><br>💬 Ask me about<br>Object detection & dataset creation, autonomous robots, web scraping pipelines, hackathon project design, or overthinking system architecture before implementation.<br><br>⚡ Fun fact<br>I’m equally obsessed with code and meaning I like understanding why a system exists as much as how it works.
 
 
 # 💻 Tech Stack:
